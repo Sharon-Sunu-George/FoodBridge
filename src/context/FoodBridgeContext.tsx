@@ -10,7 +10,7 @@ import type {
   UserRole,
 } from '../types/foodbridge';
 
-const DONATIONS_STORAGE_KEY = 'foodbridge_donations_v2';
+const DONATIONS_STORAGE_KEY = 'foodbridge_donations_v3';
 const USER_STORAGE_KEY = 'foodbridge_user_v1';
 
 interface NewDonationInput {

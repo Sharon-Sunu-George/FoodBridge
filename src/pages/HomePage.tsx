@@ -11,7 +11,7 @@ export const HomePage: React.FC = () => {
   const nearbyAvailable = donations
     .filter((d) => d.status === 'Available')
     .sort((a, b) => a.distanceKm - b.distanceKm)
-    .slice(0, 3);
+    .slice(0, 12);
 
   const totalServingsShared = donations.reduce(
     (acc, item) => acc + item.quantity,
